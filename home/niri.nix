@@ -138,6 +138,7 @@ let
         honor-xdg-activation-with-invalid-serial
     }
 
+    ${cfg.niri.extraConfig}
     // ── Клавиши ───────────────────────────────────────────────────────
     binds {
         Mod+Shift+Slash { show-hotkey-overlay; }
@@ -145,6 +146,7 @@ let
         // Программы
         Mod+T hotkey-overlay-title="Терминал" { spawn-sh "footclient --no-wait || foot"; }
         Mod+E hotkey-overlay-title="Файлы" { spawn "dolphin"; }
+${cfg.niri.extraBinds}
         Mod+Space hotkey-overlay-title="Запуск программ" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
         Mod+D hotkey-overlay-title=null { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
         Mod+S hotkey-overlay-title="Центр управления" { spawn "noctalia" "msg" "panel-toggle" "control-center"; }

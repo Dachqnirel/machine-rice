@@ -76,6 +76,10 @@
 | `rice.gpuLabel` | `""` | подпись видеокарты в fastfetch |
 | `rice.neovim.enable` | `true` | neovim-IDE |
 | `rice.claudeTheme.enable` | `false` | тема Machine для Claude Code |
+| `rice.niri.extraConfig` | `""` | свой KDL для niri: правила окон, автозапуск |
+| `rice.niri.extraBinds` | `""` | свои клавиши (внутри `binds { }`) |
+| `rice.noctalia.barStart` | `["launcher" "wallpaper" "workspaces"]` | левая часть панели |
+| `rice.noctalia.extraConfig` | `""` | свой TOML для Noctalia: плагины, виджеты |
 
 | опция (NixOS) | по умолчанию | |
 |---|---|---|

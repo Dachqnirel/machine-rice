@@ -133,7 +133,7 @@ in
 
     [bar.main]
     # Часы одни в центре — так они ровно посередине экрана
-    start              = ["launcher", "wallpaper", "workspaces"]
+    start              = ${builtins.toJSON config.rice.noctalia.barStart}
     center             = ["clock"]
     end                = ["media", "tray", "notifications", "clipboard",
                           "network", "bluetooth", "volume", "brightness", "battery",
@@ -156,5 +156,6 @@ in
     min_length       = 0
     max_length       = 220
 
+    ${config.rice.noctalia.extraConfig}
   '';
 }

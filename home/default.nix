@@ -54,6 +54,32 @@ in
       description = "Neovim как IDE в цветах палитры.";
     };
 
+    niri = {
+      extraConfig = mkOption {
+        type = types.lines;
+        default = "";
+        description = "KDL, дописывается в конфиг niri перед биндами: правила окон, spawn-at-startup.";
+      };
+      extraBinds = mkOption {
+        type = types.lines;
+        default = "";
+        description = "KDL внутри блока binds: свои клавиши.";
+      };
+    };
+
+    noctalia = {
+      barStart = mkOption {
+        type = types.listOf types.str;
+        default = [ "launcher" "wallpaper" "workspaces" ];
+        description = "Виджеты в левой части панели Noctalia.";
+      };
+      extraConfig = mkOption {
+        type = types.lines;
+        default = "";
+        description = "TOML, дописывается в конец config.toml Noctalia: плагины, настройки виджетов.";
+      };
+    };
+
     claudeTheme.enable = mkEnableOption "тему Machine для Claude Code (~/.claude/themes)";
   };
 }
